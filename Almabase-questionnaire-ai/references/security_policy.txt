@@ -1,0 +1,7 @@
+LearnX Cloud stores all customer data on AWS cloud infrastructure.
+
+All stored data is protected using AES-256 encryption.
+
+User authentication is handled through email and password login.
+
+The system guarantees 99.9% uptime.

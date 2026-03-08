@@ -1,0 +1,25 @@
+<h2>Generated Answers</h2>
+
+<table border="1">
+
+<tr>
+<th>Question</th>
+<th>Answer</th>
+<th>Citation</th>
+</tr>
+
+{% for r in results %}
+
+<tr>
+<td>{{r.question}}</td>
+<td>{{r.answer}}</td>
+<td>{{r.citation}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/export">Download Document</a>

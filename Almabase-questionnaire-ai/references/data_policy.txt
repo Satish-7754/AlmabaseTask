@@ -1,0 +1,5 @@
+LearnX Cloud performs daily automated backups of all customer data.
+
+The platform follows GDPR data protection guidelines.
+
+Access control is managed using role-based access control (RBAC).

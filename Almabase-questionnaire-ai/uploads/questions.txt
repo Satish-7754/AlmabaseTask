@@ -1,0 +1,5 @@
+Where is customer data hosted?
+Does the platform support encryption?
+How is user authentication handled?
+How often are backups performed?
+What uptime does the system guarantee?
